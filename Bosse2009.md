@@ -7,6 +7,7 @@ We address the place recognition problem, which we define as the problem of esta
 
 ## Overview
 
+
 ## Notes
 
 ## Important references
