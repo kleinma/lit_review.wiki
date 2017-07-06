@@ -12,6 +12,8 @@ We address the place recognition problem, which we define as the problem of esta
 * Introduce a metric that encodes how likely it is that the keypoint will be found in the presence of noise and occlusions during mapping passes.
 
 ## Notes
-
+* Clustering keypoints descriptors into a vocabulary set was found to be not effective for reducing the effect of commonly occurring keypoints. Thus, their system must be robust to false positive matches of non-salient keypoints.
+* Dataset found on the [RADISH website](http://radish.sourceforge.net/).
+* [Atlas framework](Bosse2004) taken as groundtruth.
 
 ## Important references
