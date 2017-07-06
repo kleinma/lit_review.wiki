@@ -16,9 +16,11 @@ We address the place recognition problem, which we define as the problem of esta
 * Dataset found on the [RADISH website](http://radish.sourceforge.net/).
 * [Atlas framework](Bosse2004) taken as groundtruth. Used to match keypoints for testing and validation of tuning and evaluating keypoint algorithms.
 * Keypoint extraction methods
-  1. Segment centroids
-  2. Curvature clusters
-  3. Mean-shift convergences
-*
+  1. Segment centroids: Intrascan - consecutive points that have small Euclidean distance become a segment. Interscan - merges close segments by mapping on a grid.
+  2. Curvature clusters - Curvature = 2nd derivative of range divided by the range. Use large positive curvature (large negative curvature often results from occlusion). Location variance is usually high due to noisiness of 2nd derivative.
+  3. Mean-shift convergences - Iterative method. Favors compact regions with high point densities.
+  4. Keypoint orientation - Inspired by [SIFT](Lowe2004). Compute weighted histogram of all laser poin orientations in the vicinity of a potential location and then fit parabolas to peaks in the histogram. If more than one significant peak exists, duplicate keypoint to accommodate each dominant orientation.
+* Evaluating keypoint extraction heuristics - evaluation metric is "stability", defined as the probability of finding a matching keypoint in the same location in two overlapping submaps.
+
 
 ## Important references
