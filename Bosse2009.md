@@ -20,7 +20,13 @@ We address the place recognition problem, which we define as the problem of esta
   2. Curvature clusters - Curvature = 2nd derivative of range divided by the range. Use large positive curvature (large negative curvature often results from occlusion). Location variance is usually high due to noisiness of 2nd derivative.
   3. Mean-shift convergences - Iterative method. Favors compact regions with high point densities.
   4. Keypoint orientation - Inspired by [SIFT](Lowe2004). Compute weighted histogram of all laser poin orientations in the vicinity of a potential location and then fit parabolas to peaks in the histogram. If more than one significant peak exists, duplicate keypoint to accommodate each dominant orientation.
-* Evaluating keypoint extraction heuristics - evaluation metric is "stability", defined as the probability of finding a matching keypoint in the same location in two overlapping submaps.
-
+* Evaluating keypoint extraction heuristics - evaluation metric is "stability", defined as the probability of finding a matching keypoint in the same location in two overlapping submaps. (Similar keypoint description is not necessary in this step.) Curvature is best.
+* Keypoint description - must maximize signal to noise ratio. 9m empirically determined radius for descriptors.
+  1. Normal orientation histogram grid
+  2. Orientation and projection histograms
+  3. Hough transform peaks
+  4. Gestalt
+  5. Shape context
+  6. Moment grid
 
 ## Important references
