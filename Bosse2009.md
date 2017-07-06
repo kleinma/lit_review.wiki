@@ -14,6 +14,11 @@ We address the place recognition problem, which we define as the problem of esta
 ## Notes
 * Clustering keypoints descriptors into a vocabulary set was found to be not effective for reducing the effect of commonly occurring keypoints. Thus, their system must be robust to false positive matches of non-salient keypoints.
 * Dataset found on the [RADISH website](http://radish.sourceforge.net/).
-* [Atlas framework](Bosse2004) taken as groundtruth.
+* [Atlas framework](Bosse2004) taken as groundtruth. Used to match keypoints for testing and validation of tuning and evaluating keypoint algorithms.
+* Keypoint extraction methods
+  1. Segment centroids
+  2. Curvature clusters
+  3. Mean-shift convergences
+*
 
 ## Important references
