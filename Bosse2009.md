@@ -22,11 +22,11 @@ We address the place recognition problem, which we define as the problem of esta
   4. Keypoint orientation - Inspired by [SIFT](Lowe2004). Compute weighted histogram of all laser poin orientations in the vicinity of a potential location and then fit parabolas to peaks in the histogram. If more than one significant peak exists, duplicate keypoint to accommodate each dominant orientation.
 * Evaluating keypoint extraction heuristics - evaluation metric is "stability", defined as the probability of finding a matching keypoint in the same location in two overlapping submaps. (Similar keypoint description is not necessary in this step.) Curvature is best.
 * Keypoint description - must maximize signal to noise ratio. 9m empirically determined radius for descriptors.
-  1. Normal orientation histogram grid
-  2. Orientation and projection histograms
-  3. Hough transform peaks
-  4. Gestalt
-  5. Shape context
-  6. Moment grid
+  1. Normal orientation histogram grid - Find out what a "scan point normal" is. (98 dimensions)
+  2. Orientation and projection histograms - (111 dimensions) [Bosse2008](Bosse2008) and [Weiss1994](Weiss1994)
+  3. Hough transform peaks - Apply Hough transform in region around keypoint. Hough space can be viewed as 2D histogram of line parameters. Good for linear features, but not points or blobs. (176 dimensions) [Tomono2004](Tomono2004)
+  4. Gestalt - Encode log-polar scan intervals around the keypoint location. Series of concentric split annuli form bins that contain the sample mean and variance of the angle to the points in that bin. (100 dimensions) [Waltheim2004](Waltheim2004)
+  5. Shape context - Dartboard histogram. (96 dimensions) [Belongie2002](Belongie2002)
+  6. Moment grid - Essentially fits an ellipse to the laser points within each cell. (104 dimensions)
 
 ## Important references
