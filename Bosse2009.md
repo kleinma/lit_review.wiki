@@ -28,5 +28,7 @@ We address the place recognition problem, which we define as the problem of esta
   4. Gestalt - Encode log-polar scan intervals around the keypoint location. Series of concentric split annuli form bins that contain the sample mean and variance of the angle to the points in that bin. (100 dimensions) [Waltheim2004](Waltheim2004)
   5. Shape context - Dartboard histogram. (96 dimensions) [Belongie2002](Belongie2002)
   6. Moment grid - Essentially fits an ellipse to the laser points within each cell. (104 dimensions)
+* Descriptor normalization and dimension reduction
+*
 
 ## Important references
