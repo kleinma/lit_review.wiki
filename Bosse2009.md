@@ -29,6 +29,10 @@ We address the place recognition problem, which we define as the problem of esta
   5. Shape context - Dartboard histogram. (96 dimensions) [Belongie2002](Belongie2002)
   6. Moment grid - Essentially fits an ellipse to the laser points within each cell. (104 dimensions)
 * Descriptor normalization and dimension reduction
+  - Each descriptor mapped by a nonlinear normalization function. (Use CFD to trasnform Xd to U(0,1).)
+  - Resulting vectors are linearly transformed to maximize the separability between matching and non-matching descriptor pairs. Using Likelihood ratio test (LRT).
+    -LRT is the hypothesis test with the most power given a maximum acceptable false alarm rate ([Neyman-Pearson Lemma](Neyman1933)).
+  - Dimensions reduced to remove elements with low signal-to-noise ratio. (This improved nearest neighbor search efficiency.)
 *
 
 ## Important references
