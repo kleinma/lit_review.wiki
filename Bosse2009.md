@@ -29,10 +29,26 @@ We address the place recognition problem, which we define as the problem of esta
   5. Shape context - Dartboard histogram. (96 dimensions) [Belongie2002](Belongie2002)
   6. Moment grid - Essentially fits an ellipse to the laser points within each cell. (104 dimensions)
 * Descriptor normalization and dimension reduction
-  - Each descriptor mapped by a nonlinear normalization function. (Use CFD to trasnform Xd to U(0,1).)
-  - Resulting vectors are linearly transformed to maximize the separability between matching and non-matching descriptor pairs. Using Likelihood ratio test (LRT).
-    -LRT is the hypothesis test with the most power given a maximum acceptable false alarm rate ([Neyman-Pearson Lemma](Neyman1933)).
-  - Dimensions reduced to remove elements with low signal-to-noise ratio. (This improved nearest neighbor search efficiency.)
-*
+  * Each descriptor mapped by a nonlinear normalization function. (Use CFD to trasnform Xd to U(0,1).)
+  * Resulting vectors are linearly transformed to maximize the separability between matching and non-matching descriptor pairs, using Likelihood ratio test (LRT). (LRT is the hypothesis test with the most power given a maximum acceptable false alarm rate ([Neyman-Pearson Lemma](Neyman1933)).) [Matthews correlation coefficient](Matthews1975) (MCC) is used as a measure to score the classification ability at a given threshold, allowing us to optimize the threshold. In this way, descriptors can be compared.
+  * Dimensions reduced to remove elements with low signal-to-noise ratio. (This improves separability and nearest neighbor search efficiency.) **Understand this section better!**
+* MCC and rank distribution used to compare keypoint descriptor models
+  * **rank distribution** gauges the probability of finding a matching descriptor in the set of k-nearest neighbors as a function of k.
+  * Moment grid and shape context descriptors performed best.
+* Nearest neighbor search
+  * Tens of thousands to millions of keypoints - database must be scalable in terms of computation and memory.
+  * Must rate accuracy of **approximate kNN algorithm** based on the rate of *salient* keypoint detection as well as the probability of recovering a correct submap match based on the vote scores. Place recognition is usually performed with only a few *salient* keypoints, while many *non-salient* keypoints tend to match at random.
+  * *salient* keypoints are those that are detectable on multiple passes and have similar appearance in descriptor space.
+  * [Previous comparison](Zlot2009) of approximate kNN search algorithms ([kd-trees](Arya1998), [spill-trees](Liu2004a), and [locality sensitive hatching](Andoni2006))
+  * Best was kd-trees using the [ANN library](http://www.cs.umd.edu/~mount/ANN).
+  * [Bkd-tree](Procopiuc2003) extension was used for the online case, enabling points to be efficiently added to the database dynamically.
+  * epsilon = 10 -> >90% recall rate for submap matches, despite salient keypoint recall rate of just above 30%.
+* Match verification performed by increasingly complex steps.
+  * Rigidity testing - Find rigid transformations using RANSAC or by finding a cluster "... by selecting the transformation with the highest number of other transformations that differ by less than a predetermined threshold." ????
+  * Histogram correlation-based map matching ([Weiss1994](Weiss1994) and [Bosse2008](Bosse2008)) - Orientation histograms (helped by entropy sequences) plus two weighted projection histograms per orientation histogram.
+  * Iterative scan matching - Correspondence: Varient of ICP which includes surface normals called "[Iterative Closest Surface](Bosse2008)" (ICS). Optimization: Robust outlier weighting assumes a Cauchy error distribution (instead of Gaussian) smoothly down-weights non-overlapping parts of map, moving objects, and ground strikes. Less likely to get stuck in local minima. ICS seeded with results from previous step.
+  * Pose graph optimization - compute global pose for each submap using relative coordinate transformations between submaps as constraints. Edges in pose graph are formed from loop closure detection and from sequential genesis of submaps. Ignore translations and solve for rotations. Then assume previous rotations and solve for translations. "Outlier transformations are discovered and discarded by iteratively reweighting each constraint by a Cauchy influence funtion of its residual in an M-estimator framework."
+* Tested on cars in suburbs and in an industrial environment with 27 relocalization events.
+
 
 ## Important references
