@@ -8,3 +8,5 @@ Welcome to the lit_review wiki!
 [Zeiler, M. D., & Fergus, R. (2014). Visualizing and Understanding Convolutional Networks. In European Conference on Computer Vision (pp. 818–833). Zürich, Switzerland: Springer International Publishing. https://doi.org/10.1007/978-3-319-10590-1_53](Zeiler2014a)
 
 [Hou, Y., Zhang, H., & Zhou, S. (2015). Convolutional Neural Network-Based Image Representation for Visual Loop Closure Detection. In Information and Automation, 2015 IEEE International Conference on (pp. 2238–2245). Lijiang, China: IEEE. https://doi.org/10.1109/ICInfA.2015.7279659](Hou2015)
+
+[Chen, Z., Lam, O., Jacobson, A., & Milford, M. (2014). Convolutional Neural Network-based Place Recognition. In Proceedings of Australasian Conference on Robotics and Automation (ACRA 2014). Melbourne, Australia. Retrieved from http://arxiv.org/abs/1411.1509](Chen2013a)
