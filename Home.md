@@ -6,3 +6,5 @@ Welcome to the lit_review wiki!
 [Bosse, M., & Zlot, R. (2009). Keypoint design and evaluation for place recognition in 2D lidar maps. Robotics and Autonomous Systems, 57(12), 1211–1224. https://doi.org/10.1016/j.robot.2009.07.009](Bosse2009)
 
 [Zeiler, M. D., & Fergus, R. (2014). Visualizing and Understanding Convolutional Networks. In European Conference on Computer Vision (pp. 818–833). Zürich, Switzerland: Springer International Publishing. https://doi.org/10.1007/978-3-319-10590-1_53](Zeiler2014a)
+
+[Hou, Y., Zhang, H., & Zhou, S. (2015). Convolutional Neural Network-Based Image Representation for Visual Loop Closure Detection. In Information and Automation, 2015 IEEE International Conference on (pp. 2238–2245). Lijiang, China: IEEE. https://doi.org/10.1109/ICInfA.2015.7279659](Hou2015)
