@@ -9,6 +9,6 @@ Welcome to the lit_review wiki!
 
 [Hou, Y., Zhang, H., & Zhou, S. (2015). Convolutional Neural Network-Based Image Representation for Visual Loop Closure Detection. In Information and Automation, 2015 IEEE International Conference on (pp. 2238–2245). Lijiang, China: IEEE. https://doi.org/10.1109/ICInfA.2015.7279659](Hou2015)
 
-[Chen, Z., Lam, O., Jacobson, A., & Milford, M. (2014). Convolutional Neural Network-based Place Recognition. In Proceedings of Australasian Conference on Robotics and Automation (ACRA 2014). Melbourne, Australia. Retrieved from http://arxiv.org/abs/1411.1509](Chen2013a)
+[Chen, Z., Lam, O., Jacobson, A., & Milford, M. (2014). Convolutional Neural Network-based Place Recognition. In Proceedings of Australasian Conference on Robotics and Automation (ACRA 2014). Melbourne, Australia. Retrieved from http://arxiv.org/abs/1411.1509](Chen2014)
 
 [Simonyan, K., Vedaldi, A., & Zisserman, A. (2014). Deep Inside Convolutional Networks: Visualising Image Classification Models and Saliency Maps. ICLR, 1–8. Retrieved from http://arxiv.org/abs/1312.6034](Simonyan2014)
