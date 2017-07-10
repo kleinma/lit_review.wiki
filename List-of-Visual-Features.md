@@ -3,3 +3,4 @@
 * Gist [Murillo2009](Murillo2009) and [Singh2010](Singh2010) (Global feature technique)
 * BRISK [Leutenegger2011](Leutenegger2011)
 * ORB [Rublee2011a](Rublee2011a) and [Mur-Artal2015](Mur-Artal2015)
+* FLIRT [Tipaldi2010a](Tipaldi2010a) and [Tipaldi2010b](Tipaldi2010b)
