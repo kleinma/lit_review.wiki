@@ -12,3 +12,5 @@ Welcome to the lit_review wiki!
 [Chen, Z., Lam, O., Jacobson, A., & Milford, M. (2014). Convolutional Neural Network-based Place Recognition. In Proceedings of Australasian Conference on Robotics and Automation (ACRA 2014). Melbourne, Australia. Retrieved from http://arxiv.org/abs/1411.1509](Chen2014)
 
 [Simonyan, K., Vedaldi, A., & Zisserman, A. (2014). Deep Inside Convolutional Networks: Visualising Image Classification Models and Saliency Maps. ICLR, 1–8. Retrieved from http://arxiv.org/abs/1312.6034](Simonyan2014)
+
+[Erhan, D., Bengio, Y., Courville, A., & Vincent, P. (2009). Visualizing higher-layer features of a deep network. Retrieved from http://igva2012.wikispaces.asu.edu/file/view/Erhan+2009+Visualizing+higher+layer+features+of+a+deep+network.pdf](Erhan2009)
