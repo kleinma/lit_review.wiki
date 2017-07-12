@@ -37,12 +37,12 @@ This paper addresses the visualisation of image classification models, learnt us
 * Shows that [DeconvNet](Zeiler2014) is similar to gradient method. (Need to understand math perfectly for both approaches!!)
 
 ## Important references
-Other implementations of this gradient method
-* [Erhan2009](Erhan2009)
-* Deep Belief Network (DBN) [Hinton2006](Hinton2006)
-* Deep unsurpervised auto-encoder [Le2012](Le2012)
-DeconvNet
-* ConvNet (and DeconvNet) [Zeiler2014](Zeiler2014)
-Calculating "class score derivative"
-* [Ciresan2012](Ciresan2012)
-* [Baehrens2010](Baehrens2010)
+* Other implementations of this gradient method
+  * [Erhan2009](Erhan2009)
+  * Deep Belief Network (DBN) [Hinton2006](Hinton2006)
+  * Deep unsurpervised auto-encoder [Le2012](Le2012)
+* DeconvNet
+  * ConvNet (and DeconvNet) [Zeiler2014](Zeiler2014)
+* Calculating "class score derivative"
+  * [Ciresan2012](Ciresan2012)
+  * [Baehrens2010](Baehrens2010)
