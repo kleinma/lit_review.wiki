@@ -1,5 +1,5 @@
 # Adaptive Deconvolutional Networks for Mid and High Level Feature Learning
-## Matthew D. Zeiler, GrahamW. Taylor and Rob Fergus
+## Matthew D. Zeiler, Graham W. Taylor and Rob Fergus
 ### Computer Vision (ICCV), 2011 IEEE International Conference on, 2011, Barcelona, Spain
 [link to paper](http://ieeexplore.ieee.org/abstract/document/6126474/)
 
