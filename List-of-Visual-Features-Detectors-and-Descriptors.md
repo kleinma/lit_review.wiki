@@ -7,5 +7,6 @@
 * ORB [Rublee2011a](Rublee2011a) and [Mur-Artal2015](Mur-Artal2015)
 * FLIRT [Tipaldi2010a](Tipaldi2010a) and [Tipaldi2010b](Tipaldi2010b)
 * HOG (Histogram of Gradients) (Descriptor)
+* Spin Images [Johnson1999](Johnson1999)
 
 For a good list, look at sidebar [here](https://en.wikipedia.org/wiki/Feature_detection_(computer_vision)).
