@@ -6,3 +6,6 @@
 * BRISK [Leutenegger2011](Leutenegger2011)
 * ORB [Rublee2011a](Rublee2011a) and [Mur-Artal2015](Mur-Artal2015)
 * FLIRT [Tipaldi2010a](Tipaldi2010a) and [Tipaldi2010b](Tipaldi2010b)
+* HOG (Histogram of Gradients) (Descriptor)
+
+For a good list, look at sidebar [here](https://en.wikipedia.org/wiki/Feature_detection_(computer_vision)).
