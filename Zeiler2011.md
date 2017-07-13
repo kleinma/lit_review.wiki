@@ -9,6 +9,7 @@ We present a hierarchical model that learns image decompositions via alternating
 ## Overview
 * "... we propose a way of learning image representations that capture structure at all scales, from low-level edges to high level object parts, in an unsupervised manner."
 * Add switches to keep track of pooling selection, allowing layers to be trained based on the image itself, not just the previous layer.
+* Used as a method of unsupervised training, similar to an autoencoder.
 
 ## Notes
 ### 1.1 Related Work
@@ -66,3 +67,4 @@ We present a hierarchical model that learns image decompositions via alternating
 
 ## Important references
 * Comparison of image representations (SIFT and HOG?) [Winder2009](Winder2009)
+* 1st paper on DeconvNets [Zeiler2010](Zeiler2010)
