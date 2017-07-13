@@ -14,3 +14,5 @@ Welcome to the lit_review wiki!
 [Simonyan, K., Vedaldi, A., & Zisserman, A. (2014). Deep Inside Convolutional Networks: Visualising Image Classification Models and Saliency Maps. ICLR, 1–8. Retrieved from http://arxiv.org/abs/1312.6034](Simonyan2014)
 
 [Erhan, D., Bengio, Y., Courville, A., & Vincent, P. (2009). Visualizing higher-layer features of a deep network. Retrieved from http://igva2012.wikispaces.asu.edu/file/view/Erhan+2009+Visualizing+higher+layer+features+of+a+deep+network.pdf](Erhan2009)
+
+[Zeiler, M. D., Taylor, G. W., & Fergus, R. (2011). Adaptive Deconvolutional Networks for Mid and High Level Feature Learning. In Computer Vision (ICCV), 2011 IEEE International Conference on (pp. 2018–2025). Barcelona, Spain: IEEE. https://doi.org/10.1109/ICCV.2011.6126474](Zeiler2011)
