@@ -16,3 +16,7 @@ Welcome to the lit_review wiki!
 [Erhan, D., Bengio, Y., Courville, A., & Vincent, P. (2009). Visualizing higher-layer features of a deep network. Retrieved from http://igva2012.wikispaces.asu.edu/file/view/Erhan+2009+Visualizing+higher+layer+features+of+a+deep+network.pdf](Erhan2009)
 
 [Zeiler, M. D., Taylor, G. W., & Fergus, R. (2011). Adaptive Deconvolutional Networks for Mid and High Level Feature Learning. In Computer Vision (ICCV), 2011 IEEE International Conference on (pp. 2018–2025). Barcelona, Spain: IEEE. https://doi.org/10.1109/ICCV.2011.6126474](Zeiler2011)
+
+[Long, J., Zhang, N., & Darrell, T. (2014). Do Convnets Learn Correspondence? In Z. Ghahramani, M. Welling, C. Cortes, N. D. Lawrence, & K. Q. Weinberger (Eds.), Advances in Neural Information Processing Systems 27 (NIPS 2014) (pp. 1–9). https://doi.org/10.1007/978-3-642-33863-2_51](Long2014)
+
+[Long, J., Shelhamer, E., & Darrell, T. (2015). Fully Convolutional Networks for Semantic Segmentation. In The IEEE Conference on Computer Vision and Pattern Recognition (CVPR) (pp. 3431–3440). Boston. Retrieved from http://www.cv-foundation.org/openaccess/content_cvpr_2015/html/Long_Fully_Convolutional_Networks_2015_CVPR_paper.html](Long2015)
